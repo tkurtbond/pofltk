@@ -128,7 +128,7 @@ BEGIN
   END;
   buf[o] := 0X;
   bu := "0x";
-  OutStr.Hex(y * 16, 6, bu);
+  OutStr.HexDigits(y * 16, 6, bu);
   NEW(b); FlInputs.OpenInput(b, inputWidth + 10, row * 25, 80, 25, "");
   b.SetTextFont(Fl.Courier);
   b.SetValue(bu);
