@@ -1,0 +1,15 @@
+{
+  "importPath": [
+    "src",
+    "src/forms",
+    "src/gl",
+    "src/glu",
+    "src/cairo",
+    "test",
+    "examples",
+    "examples/unittests",
+    "examples/unittests/gl",
+    "~/Repos/Oberon/Peaseblossom/rtl/llvm"
+  ],
+  "arguments": ["-OC", "-clear-library-path"]
+}
